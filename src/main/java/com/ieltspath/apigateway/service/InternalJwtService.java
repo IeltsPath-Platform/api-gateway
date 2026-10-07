@@ -1,8 +1,8 @@
-package com.group01.apigateway.service;
+package com.ieltspath.apigateway.service;
 
-import com.group01.apigateway.security.AuthProperties;
-import com.group01.commonsecurity.jwt.InternalJwtClaims;
-import com.group01.commonsecurity.role.CanonicalRoles;
+import com.ieltspath.apigateway.security.AuthProperties;
+import com.ieltspath.commonsecurity.jwt.InternalJwtClaims;
+import com.ieltspath.commonsecurity.role.CanonicalRoles;
 import lombok.RequiredArgsConstructor;
 import org.springframework.security.oauth2.jose.jws.MacAlgorithm;
 import org.springframework.security.oauth2.jwt.JwsHeader;

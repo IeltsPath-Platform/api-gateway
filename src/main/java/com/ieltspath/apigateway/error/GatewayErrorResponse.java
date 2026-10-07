@@ -1,4 +1,4 @@
-package com.group01.apigateway.error;
+package com.ieltspath.apigateway.error;
 
 import java.time.LocalDateTime;
 import java.util.Map;

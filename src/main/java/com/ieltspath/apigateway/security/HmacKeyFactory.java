@@ -1,4 +1,4 @@
-package com.group01.apigateway.security;
+package com.ieltspath.apigateway.security;
 
 import javax.crypto.SecretKey;
 import javax.crypto.spec.SecretKeySpec;

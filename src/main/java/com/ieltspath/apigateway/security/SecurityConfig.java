@@ -1,11 +1,11 @@
-package com.group01.apigateway.security;
+package com.ieltspath.apigateway.security;
 
 import com.fasterxml.jackson.core.JsonProcessingException;
 import com.fasterxml.jackson.databind.ObjectMapper;
-import com.group01.apigateway.error.GatewayErrorResponse;
-import com.group01.commonsecurity.jwt.InternalJwtAuthorities;
-import com.group01.commonsecurity.jwt.InternalJwtClaims;
-import com.group01.commonsecurity.role.CanonicalRoles;
+import com.ieltspath.apigateway.error.GatewayErrorResponse;
+import com.ieltspath.commonsecurity.jwt.InternalJwtAuthorities;
+import com.ieltspath.commonsecurity.jwt.InternalJwtClaims;
+import com.ieltspath.commonsecurity.role.CanonicalRoles;
 import com.nimbusds.jose.jwk.JWKSet;
 import com.nimbusds.jose.jwk.OctetSequenceKey;
 import com.nimbusds.jose.jwk.source.ImmutableJWKSet;

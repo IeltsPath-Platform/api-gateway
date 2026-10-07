@@ -1,4 +1,4 @@
-package com.group01.apigateway;
+package com.ieltspath.apigateway;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;

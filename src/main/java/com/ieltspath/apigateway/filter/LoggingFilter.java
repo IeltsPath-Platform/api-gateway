@@ -1,6 +1,6 @@
-package com.group01.apigateway.filter;
+package com.ieltspath.apigateway.filter;
 
-import com.group01.commonsecurity.header.SecurityHeaders;
+import com.ieltspath.commonsecurity.header.SecurityHeaders;
 import lombok.extern.slf4j.Slf4j;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;

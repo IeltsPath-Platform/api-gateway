@@ -1,4 +1,4 @@
-package com.group01.apigateway.security;
+package com.ieltspath.apigateway.security;
 
 import org.springframework.boot.context.properties.ConfigurationProperties;
 

@@ -1,7 +1,7 @@
-package com.group01.apigateway.filter;
+package com.ieltspath.apigateway.filter;
 
-import com.group01.apigateway.security.AuthProperties;
-import com.group01.apigateway.service.InternalJwtService;
+import com.ieltspath.apigateway.security.AuthProperties;
+import com.ieltspath.apigateway.service.InternalJwtService;
 import lombok.RequiredArgsConstructor;
 import org.springframework.cloud.gateway.filter.GatewayFilterChain;
 import org.springframework.cloud.gateway.filter.GlobalFilter;

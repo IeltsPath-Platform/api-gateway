@@ -1,4 +1,4 @@
-package com.group01.apigateway.error;
+package com.ieltspath.apigateway.error;
 
 import org.springframework.boot.web.error.ErrorAttributeOptions;
 import org.springframework.boot.web.reactive.error.DefaultErrorAttributes;

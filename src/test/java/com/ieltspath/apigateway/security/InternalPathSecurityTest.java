@@ -1,4 +1,4 @@
-package com.group01.apigateway.security;
+package com.ieltspath.apigateway.security;
 
 import com.nimbusds.jose.JWSAlgorithm;
 import com.nimbusds.jose.JWSHeader;

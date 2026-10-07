@@ -1,6 +1,6 @@
-package com.group01.apigateway.security;
+package com.ieltspath.apigateway.security;
 
-import com.group01.apigateway.service.InternalJwtService;
+import com.ieltspath.apigateway.service.InternalJwtService;
 import com.nimbusds.jose.jwk.JWKSet;
 import com.nimbusds.jose.jwk.OctetSequenceKey;
 import com.nimbusds.jose.jwk.source.ImmutableJWKSet;
