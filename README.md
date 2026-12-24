@@ -1,5 +1,7 @@
 # API Gateway
 
+Repo này được gắn vào [backend](https://github.com/hieult-dev/backend) bằng git submodule, tại `infra/api-gateway`. POM cha và thư viện dùng chung nằm ở backend, nên build và test chạy từ thư mục gốc của backend.
+
 API Gateway là điểm truy cập trung tâm cho toàn bộ hệ thống microservices. Service này được xây dựng dựa trên **Spring Cloud Gateway** và **Spring WebFlux** (reactive stack). Tất cả các request từ client (web, mobile, ứng dụng bên thứ ba) đều được định tuyến qua Gateway để đi đến các microservice backend phù hợp.
 
 ## 🚀 Tính năng chính
