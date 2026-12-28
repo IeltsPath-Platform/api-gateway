@@ -1,6 +1,4 @@
-server:
-  port: ${SERVER_PORT:8080}
-
+# Bootstrap only; runtime settings are in Config Repo: api-gateway.yaml.
 spring:
   application:
     name: api-gateway
@@ -11,8 +9,4 @@ spring:
       - optional:file:../../.env[.properties]
   cloud:
     config:
-      # Never start without routes and on built-in defaults (localhost Redis): with fail-fast the optional
-      # configserver import above fails startup when the server cannot be reached, and the container restart
-      # policy starts the gateway again. Tests opt out with spring.cloud.config.enabled=false.
       fail-fast: true
-
